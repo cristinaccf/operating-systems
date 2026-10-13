@@ -1,4 +1,4 @@
-# 🐚 Linux Shell
+# Linux Shell
 
 Kali Linux commonly uses **Bash** as its default shell.
 
@@ -613,9 +613,3 @@ $(command)
 
 ---
 
-### 🔗 Related topics
-
-* `filesystem.md` → Files and directories
-* `networking.md` → Network commands
-* `processes.md` → Running processes
-* `permissions.md` → Permissions and ownership
