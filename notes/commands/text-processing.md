@@ -396,7 +396,7 @@ cut -d: -f7 /etc/passwd | sort | uniq -c
 
 ---
 
-## 🧪 Useful HTB examples
+##  Useful examples
 
 Search configuration files for passwords:
 
@@ -445,7 +445,7 @@ grep "/bin/bash" /etc/passwd | cut -d: -f1
 
 ---
 
-## ⚡ Most useful combinations
+##  Most useful combinations
 
 ```text id="s4m8x2"
 grep "pattern" file
@@ -469,9 +469,3 @@ command | grep "pattern"
 
 ---
 
-### 🔗 Related topics
-
-* `shell.md` → Shell, pipes and redirection
-* `filesystem.md` → Files and directories
-* `users.md` → Users and groups
-* `networking.md` → Network commands
