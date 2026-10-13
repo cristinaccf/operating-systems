@@ -376,9 +376,3 @@ sudo apt autoremove
 
 ---
 
-### 🔗 Related topics
-
-* `filesystem.md` → Files and directories
-* `permissions.md` → Permissions and ownership
-* `services.md` → System services
-* `users.md` → Users and groups
