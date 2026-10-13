@@ -1,7 +1,5 @@
 # 🐚 Linux Shell
 
-> The shell is a command-line interface that allows you to interact with the operating system by executing commands and programs.
-
 Kali Linux commonly uses **Bash** as its default shell.
 
 ---
