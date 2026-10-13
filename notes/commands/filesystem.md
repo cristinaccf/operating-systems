@@ -469,9 +469,3 @@ rm notes_backup.txt
 
 ---
 
-### 🔗 Related topics
-
-* `permissions.md` → File permissions and ownership
-* `processes.md` → Running processes
-* `services.md` → System services
-* `networking.md` → Network-related commands
