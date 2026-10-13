@@ -4,7 +4,7 @@
 
 ---
 
-## 🧩 Processes & PIDs
+##  Processes & PIDs
 
 Every running process has a unique **PID**.
 
@@ -447,7 +447,7 @@ pstree -p
 
 ---
 
-## 🧪 Example workflow
+##  Example workflow
 
 List running processes:
 
@@ -480,10 +480,3 @@ top
 ```
 
 ---
-
-### 🔗 Related topics
-
-* `services.md` → System services
-* `users.md` → Users and groups
-* `permissions.md` → Permissions and ownership
-* `filesystem.md` → Files and directories
