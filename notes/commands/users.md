@@ -4,7 +4,7 @@
 
 ---
 
-## 🧩 Users and Groups
+## Users and Groups
 
 Every Linux user has:
 
@@ -511,7 +511,7 @@ You can see your own IDs with:
 
 ---
 
-## 🧪 Example workflow
+##  Example workflow
 
 Check who you are:
 
@@ -544,10 +544,3 @@ groups <username>
 ```
 
 ---
-
-### 🔗 Related topics
-
-* `permissions.md` → File permissions and ownership
-* `filesystem.md` → Files and directories
-* `processes.md` → Running processes
-* `services.md` → System services
