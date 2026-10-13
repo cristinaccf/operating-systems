@@ -188,14 +188,14 @@ echo $PATH
 
 ## 📌 Important variables
 
-| Variable  | Meaning                              |
-| --------- | ------------------------------------ |
-| `$USER`   | 👤 Current username                  |
-| `$HOME`   | 🏠 User's home directory             |
-| `$SHELL`  | 🐚 Default shell                     |
-| `$PATH`   | 📍 Directories searched for commands |
-| `$PWD`    | 📂 Current working directory         |
-| `$OLDPWD` | ↩️ Previous working directory        |
+| Variable  | Meaning                            |
+| --------- | ---------------------------------- |
+| `$USER`   |  Current username                  |
+| `$HOME`   |  User's home directory             |
+| `$SHELL`  |  Default shell                     |
+| `$PATH`   |  Directories searched for commands |
+| `$PWD`    |  Current working directory         |
+| `$OLDPWD` |  Previous working directory        |
 
 Example:
 
@@ -205,7 +205,7 @@ echo $PWD
 
 ---
 
-# 🛣️ `$PATH`
+#  `$PATH`
 
 `$PATH` contains the directories where the shell looks for executable commands.
 
@@ -382,7 +382,7 @@ ping -c 1 192.168.1.1 || echo "Host unreachable"
 
 ---
 
-## 🧠 Operators at a glance
+##  Operators at a glance
 
 ```text id="j4v9m2"
 ;    → Run both
@@ -393,7 +393,7 @@ ping -c 1 192.168.1.1 || echo "Host unreachable"
 
 ---
 
-# 📤 Standard input, output and errors
+#  Standard input, output and errors
 
 Linux programs normally use three standard streams:
 
@@ -527,7 +527,7 @@ alias
 
 ---
 
-# 🧪 Useful shell combinations
+#  Useful shell combinations
 
 Search running processes:
 
