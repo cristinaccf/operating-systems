@@ -392,7 +392,7 @@ ping -c 4 <IP>
 
 ---
 
-## 🧩 Useful options to remember
+##  Useful options to remember
 
 ```text
 ip a
@@ -421,10 +421,3 @@ dig <domain>
 ```
 
 ---
-
-### 🔗 Related topics
-
-* `services.md` → System services
-* `processes.md` → Running processes
-* `filesystem.md` → Files and directories
-* `permissions.md` → Permissions and ownership
