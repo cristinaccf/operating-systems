@@ -4,7 +4,7 @@
 
 ---
 
-## 🧩 Understanding permissions
+##  Understanding permissions
 
 Linux permissions are divided into three categories:
 
@@ -146,7 +146,7 @@ The permission is:
 
 ---
 
-## ⭐ Common permission values
+##  Common permission values
 
 | Number | Permissions | Meaning                |
 | -----: | ----------- | ---------------------- |
@@ -419,9 +419,3 @@ Common:
 
 ---
 
-### 🔗 Related topics
-
-* `filesystem.md` → Files and directories
-* `users.md` → Users and groups
-* `processes.md` → Running processes
-* `services.md` → System services
