@@ -4,7 +4,7 @@
 
 ---
 
-## 📌 What is `systemctl`?
+##  What is `systemctl`?
 
 `systemctl` is the main command used to interact with **systemd**, the service manager used by many modern Linux distributions.
 
@@ -167,7 +167,7 @@ Shows the service units currently loaded by `systemd`.
 
 ---
 
-## 🧪 Example
+##  Example
 
 Check whether SSH is running:
 
@@ -195,9 +195,3 @@ sudo systemctl enable --now ssh
 
 ---
 
-### 🔗 Related commands
-
-* `service` → Another way to manage services
-* `journalctl` → View service and system logs
-* `ps` → View running processes
-* `ss` → View network connections and listening ports
