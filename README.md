@@ -1,8 +1,4 @@
-# 🐧 Linux
+#  Operating Systems
 
-Notes and practical labs for learning Linux and cybersecurity.
+Notes and cheatsheets for Linux and Windows
 
-## Contents
-
-- `notes/` → Linux theory, commands and cheatsheets
-- `lab/` → Practical exercises and experiments
