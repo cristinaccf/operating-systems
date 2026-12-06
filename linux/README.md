@@ -1,7 +1,7 @@
 # 🐧 Linux
 
-Notes and practical labs for learning Linux and cybersecurity.
+Notes and practical labs for learning Linux, system administration, and cybersecurity.
 
 ## Contents
 
-- `commands/` → Linux commands and cheatsheets
+- `commands/` → Linux commands, useful options, and cheatsheets.
